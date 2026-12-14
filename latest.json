@@ -1,22 +1,22 @@
 {
-  "version": "4.3",
+  "version": "4.4",
   "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/latest",
-  "notes": "- One Mac download for every Mac: the same installer works on Apple Silicon and on Intel.\n- New role: Onboarding Engineers can now sign in and join or leave any channel, one at a time.",
+  "notes": "- Sign-in now goes through the SupportTeam Slack app. In the next few days the app will ask you to sign in again, once.\n- When a saved sign-in expires, the app now asks you to sign in again instead of showing \"No access\".",
   "platforms": {
     "macos-arm64": {
-      "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-macOS.dmg",
-      "sha256": "ab97a1c2727c672f7e27efca721bd5e53b099caca5e5ea739ccc71437e091021",
-      "size": 29718892
+      "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.4/AudioLink-Slack-Manager-4.4-macOS.dmg",
+      "sha256": "7898465de4d3e9265de02348ee263ad5a22942f09d8840e7308d6474b17928dd",
+      "size": 29749979
     },
     "macos-x86_64": {
-      "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-macOS.dmg",
-      "sha256": "ab97a1c2727c672f7e27efca721bd5e53b099caca5e5ea739ccc71437e091021",
-      "size": 29718892
+      "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.4/AudioLink-Slack-Manager-4.4-macOS.dmg",
+      "sha256": "7898465de4d3e9265de02348ee263ad5a22942f09d8840e7308d6474b17928dd",
+      "size": 29749979
     },
     "windows-x86_64": {
-      "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-Windows.zip",
-      "sha256": "102a7873a07359133824edb2218739a436b75f5808393a355f89fe6802f9c592",
-      "size": 20799331
+      "url": "https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.4/AudioLink-Slack-Manager-4.4-Windows.zip",
+      "sha256": "5f33b2a195c4bc39fddca211fa9453fa1e087167e6492c4fec52096d79b2c00a",
+      "size": 20825595
     }
   }
 }
